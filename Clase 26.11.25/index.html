@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INF-113</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Inicio de Sesión con Validaciones</h1>
+    <form>
+      <label for="userEmail">Usuario (Email):</label>
+      <input type="email" id="userEmail" name="userEmail" required />
+      <br />
+
+      <label for="password">Contraseña (4 caracteres):</label>
+      <div class="password-container">
+        <input type="password" id="password" name="password" required />
+        <span class="toggle-password" id="toggleIcon" onclick="togglePasswordVisibility()">👁️</span>
+      </div>
+      <br />
+      
+      <label for="phone">Teléfono (La Paz):</label>
+      <input type="text" id="phone" name="phone" placeholder="+591 12345678" required />
+      <br />
+
+      <button type="button" onclick="validateLogin()">
+        Iniciar Sesión
+      </button>
+    <script src="main.js"></script>
+
+    java script que permita ver al contraseña
+</body>
+</html>
